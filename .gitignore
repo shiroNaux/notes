@@ -12,3 +12,8 @@ replit.nix
 .quartz/
 quartz/cli/tui/dist/
 .turbo/
+
+# Spec Kit (local dev only)
+.specify/
+.agents/skills/speckit-*/
+specs/
